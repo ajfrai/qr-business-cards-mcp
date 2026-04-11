@@ -11,7 +11,7 @@ Your AI assistant can:
 - **Look up existing profiles** — retrieve profile details by ID
 - **Get pricing & packages** — 50/100/250 printed cards shipped to your door
 
-Each profile gets a public URL with a QR code. Scan it to see the digital business card. Order printed cards from $15.99 (with promo code LAUNCH20).
+Each profile gets a public URL with a QR code. Scan it to see the digital business card. Order printed cards from $23.99 (with promo code LAUNCH20 for 20% off).
 
 ## Setup
 
@@ -96,17 +96,21 @@ The assistant will call `create_profile`, and you'll get back a link to your dig
 
 | Package | Cards | Price |
 |---------|-------|-------|
-| Starter | 50 | $19.99 |
-| Professional | 100 | $34.99 |
-| Business | 250 | $89.99 |
+| Starter | 50 | $29.99 |
+| Professional | 100 | $49.99 |
+| Business | 250 | $109.99 |
 
-Use promo code **LAUNCH20** for 20% off.
+Use promo code **LAUNCH20** for 20% off — ends April 18.
+
+Free shipping included with every order. Premium 14pt card stock.
 
 ## Links
 
 - **Website:** [qr-business-cards.com](https://qr-business-cards.com)
+- **Create a Card:** [qr-business-cards.com/qr-business-card/create](https://qr-business-cards.com/qr-business-card/create)
 - **OpenAPI Spec:** [qr-business-cards.com/api/openapi](https://qr-business-cards.com/api/openapi)
 - **Developer Docs:** [qr-business-cards.com/developers](https://qr-business-cards.com/developers)
+- **Compare Alternatives:** [qr-business-cards.com/compare](https://qr-business-cards.com/compare)
 
 ## License
 
